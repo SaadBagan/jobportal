@@ -1,0 +1,39 @@
+# Maven target directory
+/target/
+
+# Logs
+*.log
+
+# IntelliJ IDEA files
+.idea/
+*.iml
+*.iws
+
+# Eclipse files
+.project
+.classpath
+.settings/
+bin/
+.buildpath
+
+# Tomcat / Server-specific generated files
+*.war
+*.ear
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.tmp
+*.swp
+
+# VS Code
+.vscode/
+
+# Java
+*.class
+
+# Local configs
+*.properties.local
